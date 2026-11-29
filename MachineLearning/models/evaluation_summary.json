@@ -1,49 +1,55 @@
 {
   "stratified_final": {
     "model": "LightGBM (Optuna)",
-    "cv_roc_auc": 0.94539,
-    "oof_optimal_threshold": 0.4,
+    "train_roc_auc": 0.97627,
+    "cv_roc_auc": 0.94224,
+    "train_log_loss": 0.20598,
+    "cv_log_loss": 0.29016,
+    "oof_optimal_threshold": 0.36,
     "test_metrics_050": {
-      "roc_auc": 0.95112,
-      "pr_auc": 0.92835,
-      "f1": 0.82863,
-      "precision": 0.84745,
-      "recall": 0.81063,
-      "accuracy": 0.87568,
-      "log_loss": 0.26585
+      "roc_auc": 0.94715,
+      "pr_auc": 0.92189,
+      "f1": 0.8222,
+      "precision": 0.84082,
+      "recall": 0.80439,
+      "accuracy": 0.87102,
+      "log_loss": 0.27816
     },
     "test_metrics_oof_opt": {
-      "roc_auc": 0.95112,
-      "pr_auc": 0.92835,
-      "f1": 0.83554,
-      "precision": 0.81057,
-      "recall": 0.8621,
-      "accuracy": 0.87417,
-      "log_loss": 0.26585
+      "roc_auc": 0.94715,
+      "pr_auc": 0.92189,
+      "f1": 0.82578,
+      "precision": 0.78362,
+      "recall": 0.87272,
+      "accuracy": 0.86347,
+      "log_loss": 0.27816
     }
   },
   "oot_final": {
     "model": "LightGBM (OOT Optuna)",
     "oot_cutoff_arrival_date": "2017-05-01",
-    "cv_roc_auc": 0.95269,
+    "train_roc_auc": 0.98791,
+    "cv_roc_auc": 0.95116,
+    "train_log_loss": 0.15772,
+    "cv_log_loss": 0.26685,
     "oof_optimal_threshold": 0.42,
     "test_metrics_050": {
-      "roc_auc": 0.89447,
-      "pr_auc": 0.85329,
-      "f1": 0.73453,
-      "precision": 0.79516,
-      "recall": 0.68248,
-      "accuracy": 0.79984,
-      "log_loss": 0.39564
+      "roc_auc": 0.89109,
+      "pr_auc": 0.84888,
+      "f1": 0.73032,
+      "precision": 0.79376,
+      "recall": 0.67626,
+      "accuracy": 0.79736,
+      "log_loss": 0.41277
     },
     "test_metrics_oof_opt": {
-      "roc_auc": 0.89447,
-      "pr_auc": 0.85329,
-      "f1": 0.75237,
-      "precision": 0.76736,
-      "recall": 0.73794,
-      "accuracy": 0.8029,
-      "log_loss": 0.39564
+      "roc_auc": 0.89109,
+      "pr_auc": 0.84888,
+      "f1": 0.74633,
+      "precision": 0.76889,
+      "recall": 0.72505,
+      "accuracy": 0.80002,
+      "log_loss": 0.41277
     }
   }
 }

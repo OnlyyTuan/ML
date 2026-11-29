@@ -34,7 +34,6 @@
     "market_segment",
     "distribution_channel",
     "reserved_room_type",
-    "deposit_type",
     "customer_type"
   ],
   "high_card_cat_cols": [
@@ -47,7 +46,8 @@
     "reservation_status_date",
     "assigned_room_type",
     "booking_changes",
-    "days_in_waiting_list"
+    "days_in_waiting_list",
+    "deposit_type"
   ],
   "deferred_missing_cols": [
     "children",
@@ -61,29 +61,29 @@
   "shapes": {
     "cleaned_total": [
       119209,
-      36
+      35
     ],
     "train_strat": [
-      95367,
-      36
+      95368,
+      35
     ],
     "test_strat": [
-      23842,
-      36
+      23841,
+      35
     ],
     "train_oot": [
       97032,
-      36
+      35
     ],
     "test_oot": [
       22177,
-      36
+      35
     ]
   },
   "target_rates": {
     "cleaned_total": 0.3708,
     "train_strat": 0.3708,
-    "test_strat": 0.3708,
+    "test_strat": 0.3707,
     "train_oot": 0.3628,
     "test_oot": 0.4057
   },

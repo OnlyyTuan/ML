@@ -1,5 +1,0 @@
-variant,time_ms_p50,speedup
-"Không fuse (3 vòng lặp, 2 mảng tạm)",111.87510000308976,1.0
-Chunked computation + tái sử dụng buffer,42.837799999688286,2.611597701186892
-numexpr (1 luồng),65.52889999875333,1.7072635128198115
-Fused kernel 1 vòng lặp (numba),36.41000000061467,3.0726476243120318
