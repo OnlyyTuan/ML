@@ -1,0 +1,14 @@
+{
+  "stratified_final": {
+    "model": "LightGBM (Optuna)",
+    "n_train": 95368,
+    "train_roc_auc": 0.97627,
+    "train_log_loss": 0.20598
+  },
+  "oot_final": {
+    "model": "LightGBM (OOT Optuna)",
+    "n_train": 97032,
+    "train_roc_auc": 0.98791,
+    "train_log_loss": 0.15772
+  }
+}
